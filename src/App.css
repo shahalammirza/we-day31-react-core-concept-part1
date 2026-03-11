@@ -40,3 +40,10 @@
 .read-the-docs {
   color: #888;
 }
+
+.Student{
+  padding: 10px;
+  margin: 10px;
+  border: 4px solid salmon;
+  border-radius: 10px;
+}
