@@ -1,9 +1,37 @@
-import './App.css'
+import Actor from './Actor.jsx';
+import './App.css';
+import ToDo from './ToDo.jsx';
+import Singer from './Singer.jsx';
+
+import Libary from './Libary.jsx';
 
 function App() {
+
+  const actors = ['Rajjak', 'Shakib Khan', 'Alamgir', 'Jasim', 'Bappa Raj'];
+
+  const singers = [
+    {id: 1, name: 'Jems', age: 55},
+    {id: 1, name: 'Ayub baccu', age: 45},
+    {id: 1, name: 'Tahsan', age: 65}
+  ]
+
+  const Books = [
+    {id: 1, name: 'Biology', price: 120},
+    {id: 2, name: 'Physics', price: 230},
+    {id: 3, name: 'Chemistry', price: 240},
+    {id: 4, name: 'Higher Math', price: 450}
+  ]
+
+
+  const time = 50;
   return (
     <>
-      <h1>React Core Concept</h1>
+      <Libary books={Books}></Libary>
+
+
+
+
+      {/* <h1>React Core Concept</h1>
       <Student></Student>
       <Student></Student>
       <Person></Person>
@@ -13,7 +41,64 @@ function App() {
       <Device name="Laptop" price="200000tk"></Device>
       <Device name="Mobile" price="10000tk"></Device>
       <Device name="Tablet" price="20000000tk"></Device>
+
+      <Player name="shakib" runs="10000"></Player>
+
+      <Salami name="Eid ul fitor" amount="20tk"></Salami>
+      <Salami name="Eid ul Ajha"></Salami>
+
+      <Book name="love story" price="400"></Book>
+      <Book name="Bussiness mind"></Book> */}
+
+      {/* <Food name="Eat burger" isHungry={true}></Food>
+      <Food name="thuristy Eat water" isHungry={false}></Food>
+      <Food name="Eat some banana" isHungry={true}></Food> */}
+
+      {/* <ToDo task='Revise javascript' isDone={false}></ToDo>
+      <ToDo task='Html CSS' isDone={true} time="1000"></ToDo>
+      <ToDo task='Take a shower' isDone={true}></ToDo> */}
+
+      {/* {
+        actors.map((actor) => <Actor actor={actor}></Actor>)
+      }
+
+      {
+        singers.map((singer) => <Singer singer={singer}></Singer>)
+      } */}
+
+
+
     </>
+  )
+}
+
+function Book({name, price=500}){
+  return(
+    <div className='Student'>
+      <p>Name: {name}</p>
+      <p>Price: {price}</p>
+    </div>
+
+
+  )
+}
+
+function Salami ({name, amount=0}){
+  return (
+    <div className='Student'>
+      <p>Salami for: {name}</p>
+      <p>Amount: {amount}</p>
+    </div>
+
+  )
+}
+
+function Player ({name, runs}){
+  return(
+    <div className='Student'>
+      <p>name: {name}</p>
+      <p>Runs: {runs}</p>
+    </div>
   )
 }
 
